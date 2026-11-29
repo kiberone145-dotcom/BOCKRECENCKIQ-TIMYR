@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для любимой мамы ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #ffe0eb, #ffb6c9, #fff0f5);
+    color: #9e174b;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header {
+    padding: 65px 15px 30px;
+}
+
+h1 {
+    font-size: 45px;
+    text-shadow: 2px 2px 8px #ffffff;
+}
+
+.subtitle {
+    font-size: 21px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.8);
+    padding: 35px 20px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #d66b91;
+}
+
+button {
+    display: block;
+    width: 90%;
+    max-width: 400px;
+    margin: 15px auto;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #e84376;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #c92860;
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 20px;
+    font-size: 21px;
+    line-height: 1.6;
+    animation: appear 0.6s;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.roses {
+    font-size: 45px;
+    margin: 20px;
+}
+
+footer {
+    padding: 30px;
+    font-size: 18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="roses">🌹🌷🌹</div>
+    <h1>Любимой мамочке ❤️</h1>
+    <p class="subtitle">
+        Этот маленький сайт создан специально для тебя!
+    </p>
+</header>
+
+<div class="container">
+    <div class="card">
+
+        <h2>💌 У меня есть для тебя кое-что...</h2>
+
+        <p>Нажимай на кнопки и открывай мои поздравления!</p>
+
+        <button onclick="showMessage(1)">
+            🌹 Самые тёплые слова
+        </button>
+
+        <button onclick="showMessage(2)">
+            💗 Спасибо тебе, мамочка
+        </button>
+
+        <button onclick="showMessage(3)">
+            🎁 Моё пожелание
+        </button>
+
+        <div id="message"></div>
+
+    </div>
+</div>
+
+<footer>
+    🌸 Я тебя очень люблю! 🌸
+    <br>
+    ❤️ Твой ребёнок ❤️
+</footer>
+
+<script>
+function showMessage(number) {
+    let message = document.getElementById("message");
+
+    let texts = {
+        1: "🌹 Мамочка, ты самый дорогой человек в моей жизни! Желаю тебе счастья, радости, улыбок и много прекрасных дней! ❤️",
+
+        2: "💗 Спасибо за твою заботу, доброту, поддержку и любовь. Спасибо, что всегда рядом и веришь в меня! Ты самая лучшая мама!",
+
+        3: "🎁 Желаю тебе крепкого здоровья, исполнения желаний, побольше счастливых моментов и море цветов! Пусть каждый день будет прекрасным! 🌷"
+    };
+
+    message.style.display = "block";
+    message.innerHTML = "<div style='font-size:40px'>🌹💐🌹</div>" + texts[number];
+}
+</script>
+
+</body>
+</html>
